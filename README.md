@@ -1,2 +1,2 @@
 # test-repo
-Sample repository to test out changes
+Sample repository for experimenting changes
